@@ -1,3 +1,13 @@
+# Notice: Repository Deprecation
+
+This repository is deprecated and no longer actively maintained. It was built on Google Cloud's Vertex AI **PaLM** APIs, which Google has since retired and replaced with Gemini. **The demo will not run as-is.**
+
+This repository remains accessible for reference purposes only. It will not receive further updates, bug fixes, or security patches, and may expose you to security vulnerabilities and compatibility issues. Any use is at your own risk.
+
+For current, maintained examples of generative AI with MongoDB — including RAG, AI agents, and chatbots — see the [MongoDB GenAI Showcase](https://github.com/mongodb-developer/GenAI-Showcase) and the [MongoDB Developer Center](https://mongodb.com/developer).
+
+---
+
 # Generative AI Customer Service Chatbot
 
 This is a demo of a customer service chatbot using Generative AI through Google Cloud's Vertex AI PaLM APIs. The app also leverages MongoDB Atlas Search to look for relevant answers in a MongoDB Atlas database. Finally, the app can detect dissatisfied customers with sentiment analysis.
